@@ -14,6 +14,10 @@ ___________________
 /api/auth/signup
 
 
+
+
+
+
 # Thoughts
 ___________________
 
@@ -39,6 +43,11 @@ ___________________
 
 ## DELETE a post
 /api/Toughts/delete/post/:post_id
+
+
+
+
+
 
 
 
